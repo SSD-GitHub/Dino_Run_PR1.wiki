@@ -5,7 +5,7 @@
 
 * There are two obstacles in our game: the cactus’ and the teradactyl.
 
-*  To avoid obstacles the player can:
+* To avoid obstacles the player can:
 
 * Jump: space bar or up arrow key   
 * Crouch: down arrow key  
