@@ -7,9 +7,9 @@
 
 *  To avoid obstacles the player can:
 
-&nbsp * Jump: space bar or up arrow key   
-&nbsp * Crouch: down arrow key  
-&nbsp * Move forward: right arrow key  
+* Jump: space bar or up arrow key   
+* Crouch: down arrow key  
+* Move forward: right arrow key  
 
 * The health bar indicates the players health (starting at 100). 
 
