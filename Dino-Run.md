@@ -6,6 +6,7 @@
 * There are two obstacles in our game: the cactus’ and the teradactyl.
 
 *  To avoid obstacles the player can:
+
 •	Jump: space bar or up arrow key  
 •	Crouch: down arrow key 
 •	Move forward: right arrow key
@@ -13,6 +14,7 @@
 * The health bar indicates the players health (starting at 100). 
 
 * The player will lose points by hitting obstacles:
+
 •	Cactus: minus 10 points
 •	Tetradactyl: minus 30 points
 
