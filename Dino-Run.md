@@ -1,11 +1,24 @@
-# User Requirements
+# Requirements
+* The main character of our game is the Dinosaur.
 
-* The main character is the dinosaur. the aim of the game being to survive as long as possible by not running into obstacles such as the cactus and the tetradactyl. 
+* The objective of our game is to stay alive as long as possible by avoiding obstacles.
 
-* He can jump or crouch to avoid obstacles, both the space key and up arrow key will allow the main character to jump, the down arrow key is for the character to crouch, the right arrow key is for the character to move forward.
+* There are two obstacles in our game: the cactus’ and the teradactyl.
 
-* We have a health bar and this indicates the health points, you start at a 100 points, however you will lose points if you run into an obstacle, different obstacles will inflict different amounts of damage, 10 points are deducted if you hit the cactus and 30 points if you run into the tetradactyl.
+*  To avoid obstacles the player can:
+•	Jump: space bar or up arrow key  
+•	Crouch: down arrow key 
+•	Move forward: right arrow key
 
-* when you run into any of the obstacles, they automatically disappear. if you deplete all of your health points, the game automatically restarts.
+* The health bar indicates the players health (starting at 100). 
+
+* The player will lose points by hitting obstacles:
+•	Cactus: minus 10 points
+•	Tetradactyl: minus 30 points
+
+* when you run into any of the obstacles, they automatically disappear. 
+
+* if you deplete all of your health points, the game will automatically restarts.
 
 * we have implemented gold coins which helps you redeem health points.
+
