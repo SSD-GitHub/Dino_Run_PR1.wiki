@@ -1,3 +1,4 @@
+# User Requirements
 The main character is the dinosaur. the aim of the game being to survive as long as possible by not running into obstacles such as the cactus and the tetradactyl. 
 
 He can jump or crouch to avoid obstacles, both the space key and up arrow key will allow the main character to jump, the down arrow key is for the character to crouch, the right arrow key is for the character to move forward.
