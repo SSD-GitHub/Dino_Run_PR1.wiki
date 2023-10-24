@@ -15,8 +15,8 @@
 
 * The player will lose points by hitting obstacles:
 
-•	Cactus: minus 10 points  
-•	Tetradactyl: minus 30 points  
+* Cactus: minus 10 points  
+* Tetradactyl: minus 30 points  
 
 * when you run into any of the obstacles, they automatically disappear. 
 
