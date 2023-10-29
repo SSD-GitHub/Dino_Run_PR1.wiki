@@ -20,7 +20,7 @@
 
 * when you run into any of the obstacles, they will automatically disappear. 
 
-* if you deplete all of your health points, the game will automatically restart.
+* if you deplete all your health points, the game will automatically restart.
 
 * The player can collect coins to replenish their health.
 
