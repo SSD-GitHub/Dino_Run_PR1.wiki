@@ -18,9 +18,9 @@
   * Cactus: minus 10 points  
   * Tetradactyl: minus 30 points  
 
-* when you run into any of the obstacles, they automatically disappear. 
+* when you run into any of the obstacles, they will automatically disappear. 
 
-* if you deplete all of your health points, the game will automatically restarts.
+* if you deplete all of your health points, the game will automatically restart.
 
-* we have implemented gold coins which helps you redeem health points.
+* The player can collect coins to replenish their health.
 
